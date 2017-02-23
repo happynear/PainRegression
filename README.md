@@ -15,7 +15,7 @@ https://arxiv.org/abs/1702.06925
 
 #Training
 
-1. Download the UNBC-McMaster Shoulder Pain Dataset(http://www.pitt.edu/~emotion/um-spread.htm). 
+1. Download the UNBC-McMaster Shoulder Pain Dataset(http://www.consortium.ri.cmu.edu/painagree/). 
 
 2. Download the pre-trained face verification model from [Google Drive](https://drive.google.com/file/d/0B0OhXbSTAU1HUTVhNE1sX1o2STQ/view?usp=sharing).
 
