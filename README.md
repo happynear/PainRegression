@@ -17,7 +17,7 @@ https://arxiv.org/abs/1702.06925
 
 1. Download the UNBC-McMaster Shoulder Pain Dataset(http://www.consortium.ri.cmu.edu/painagree/). 
 
-2. Download the pre-trained face verification model from [Google Drive](https://drive.google.com/file/d/0B0OhXbSTAU1HUTVhNE1sX1o2STQ/view?usp=sharing).
+2. Download the pre-trained face verification model from [Google Drive](https://drive.google.com/file/d/0B0OhXbSTAU1HUTVhNE1sX1o2STQ/view?usp=sharing) or [Baidu Yun](http://pan.baidu.com/s/1pKOmZZt).
 
 3. Detect and align the faces in the dataset by [scripts/general_align.m](https://github.com/happynear/PainRegression/blob/master/scripts/general_align.m).
 
